@@ -1,0 +1,49 @@
+.compatibility-checker {
+    width: 90%;
+    margin: 80px auto;
+    padding: 40px;
+
+    background: #181818;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .35);
+}
+
+.compatibility-checker h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.compatibility-checker p {
+    color: #bdbdbd;
+    margin-bottom: 30px;
+}
+
+.compatibility-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.compatibility-form select {
+    background: #242424;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.compatibility-form button {
+    background: #72db10;
+    color: black;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.compatibility-form button:hover {
+    background: #59b30d;
+}

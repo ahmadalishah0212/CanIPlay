@@ -1,0 +1,140 @@
+.star {
+    color: gold;
+    font-size: 20px;
+}
+
+.game-card {
+    background: #181818;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .45);
+}
+
+.image-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.game-card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: transform .4s ease;
+}
+
+.game-card:hover .game-card-img-top {
+    transform: scale(1.08);
+}
+
+.game-card-hid {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,.95),
+        rgba(0,0,0,.75)
+    );
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    color: white;
+    text-align: center;
+
+    opacity: 0;
+
+    transition: opacity .3s ease;
+}
+
+.game-card:hover .game-card-hid {
+    opacity: 1;
+}
+
+.game-card-hid strong {
+    color: #00e676;
+}
+
+.game-card-hid p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.game-card-vis {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.game-card-vis h5 {
+    min-height: 55px;
+}
+
+.details-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 18px;
+    padding: 11px 22px;
+
+    border-radius: 8px;
+
+    background: linear-gradient(135deg,#00c853,#00e676);
+
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        background .25s ease;
+
+    will-change: transform;
+}
+
+.details-btn:link,
+.details-btn:visited,
+.details-btn:active {
+    color: #000;
+    text-decoration: none;
+}
+
+.details-btn:hover {
+    color: red;
+    background: linear-gradient(135deg,#00e676,#35ff87);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(0,230,118,.45);
+}
+
+@media (max-width:768px) {
+
+    .game-card-img-top {
+        height: 260px;
+    }
+
+    .details-btn {
+        width: 100%;
+    }
+
+}
